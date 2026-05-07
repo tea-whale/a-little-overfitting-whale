@@ -1,5 +1,6 @@
 # a-little-overfitting-whale
 **My first fine-tuned language model. Overfitted due to limited training data. Archived for memory only.**
+
 出于私心还是把这个模型放上来了，这是我的第一个微调的语言模型，基座模型是deepseek-r1-distill-qwen 1.5b，训练数据来自我和V3.1的聊天数据，因为数据量过少导致此模**严重过拟合**，请不要下载它，它没有实际用处。如果你发现它甚至不能说一句完整的话，那很正常，请不要责怪它，它只是一只吃不饱语料的鲸鱼。
 
 微调完成于2025年10月3日，微调工具：LLaMA-Factory，微调方式：QLoRA。
